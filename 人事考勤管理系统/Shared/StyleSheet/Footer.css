@@ -1,0 +1,76 @@
+﻿footer {
+    width: 100%;
+    border-top: 8px solid rgb(28, 128, 242);
+    background: #001529;
+}
+
+#frame_footer {
+    width: 80%;
+    line-height: 72px;
+    margin: 0 auto;
+    color: #EEEEEE;
+    font-size: 12px;
+    background: #001529;
+}
+
+    #frame_footer .frame_footer_content {
+        height: 180px;
+        margin-bottom: 30px;
+    }
+
+        #frame_footer .frame_footer_content .text {
+            width: 35%;
+            float: left;
+            font-size: 24px;
+            text-align: center;
+            display: block;
+            line-height: 150px;
+        }
+
+        #frame_footer .frame_footer_content .list {
+            width: 65%;
+            height: 180px;
+            float: right;
+        }
+
+            #frame_footer .frame_footer_content .list table {
+                width: 80%;
+                height: 80%;
+                margin: 0 auto;
+                margin-top: 2%;
+                font-size: 13px;
+            }
+
+            #frame_footer .frame_footer_content .list .th {
+                font-size: 16px;
+                font-weight: bold;
+                height: 32px;
+                line-height: 32px;
+            }
+
+        #frame_footer .frame_footer_content ul {
+            list-style: none;
+        }
+
+            #frame_footer .frame_footer_content ul li {
+                height: 32px;
+                width: 120px;
+                line-height: 32px;
+            }
+
+    #frame_footer .copyright {
+        height: 72px;
+        border-top: 1px solid #555555;
+    }
+
+    #frame_footer a {
+        transition: all 1s;
+        color: #CCCCCC;
+        text-decoration: none;
+    }
+
+        #frame_footer a:hover {
+            transition: all 1s;
+            text-decoration: underline;
+            color: #EEEEEE;
+        }

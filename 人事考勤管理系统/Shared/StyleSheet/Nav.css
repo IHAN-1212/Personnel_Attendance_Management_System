@@ -1,0 +1,153 @@
+﻿#nav {
+    width: 100%;
+    height: 64px;
+    background: #001529;
+    box-shadow: rgb(4 17 29 / 50%) 0px 0px 4px 0px;
+    position: sticky;
+    top: 0px;
+    z-index: 110;
+}
+
+#menu {
+    width: 80%;
+    height: 64px;
+    margin: 0 auto;
+    color: rgba(255,255,255,0.65);
+}
+
+#logo {
+    width: 300px;
+    height: 64px;
+    display: inline-block;
+    float: left;
+}
+
+    #logo a {
+        text-decoration: none;
+        display: inline-block;
+    }
+
+        #logo a img {
+            display: inline-block;
+            vertical-align: middle;
+        }
+
+        #logo a font {
+            padding-left: 5px;
+            line-height: 64px;
+            color: white;
+            font-size: 16px;
+        }
+
+#Item {
+    list-style: none;
+}
+
+    #Item li {
+        width: 160px;
+        height: 64px;
+        text-align: center;
+        display: inline-block;
+        float: left;
+    }
+
+.opt {
+    background: #1890ff;
+    color: white;
+    width: 160px;
+    height: 64px;
+    line-height: 64px;
+    font-size: 16px;
+    text-decoration: none;
+    display: block;
+    transition: all 1s;
+}
+
+#Item li a {
+    width: 160px;
+    height: 64px;
+    line-height: 64px;
+    font-size: 16px;
+    text-decoration: none;
+    display: block;
+    transition: all 1s;
+    color: rgba(255,255,255,0.65);
+}
+
+    #Item li a:hover {
+        transition: all 1s;
+        color: white;
+    }
+
+.icon {
+    width: 16px;
+    height: 16px;
+    margin-right: 4px;
+}
+
+#User {
+    width: 200px;
+    height: 64px;
+    line-height: 64px;
+    text-align: center;
+    display: inline-block;
+    transition: all 1s;
+    float: right;
+}
+
+    #User:hover {
+        transition: all 1s;
+        background: #293b4b;
+    }
+
+.portrait {
+    width: 36px;
+    height: 36px;
+    margin-right: 4px;
+    border: 1px solid red;
+    border-radius: 50%;
+}
+
+.father {
+    display: inline-block;
+    /*relative生成相对定位的元素，相对于其正常位置进行定位。*/
+    position: relative;
+}
+
+.son {
+    position: absolute;
+    background-color: #001529;
+    display: none;
+    transition: all 1s;
+    color: rgba(255,255,255,0.65);
+    top: 64px;
+    left: 0px;
+    right: 0px;
+    padding-left: 0px;
+}
+
+    .son li {
+        list-style: none;
+    }
+
+        .son li:hover {
+            background-color: #293B4B;
+        }
+
+        .son li a {
+            font-size: 16px;
+            text-decoration: none;
+            display: block;
+            transition: all 1s;
+            color: rgba(255,255,255,0.65);
+        }
+
+            .son li a:hover {
+                transition: all 1s;
+                color: white;
+                text-decoration: underline;
+            }
+
+.father:hover .son {
+    display: block;
+}

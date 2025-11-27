@@ -1,0 +1,126 @@
+﻿* {
+    padding: 0px;
+    margin: 0px;
+}
+
+body {
+    background: #EEEEEE;
+}
+
+#frame_nav {
+    width: 100%;
+    height: 54px;
+    background: #001529;
+    box-shadow: rgb(4 17 29 / 50%) 0px 0px 4px 0px;
+    position: sticky;
+    top: 0px;
+    z-index: 110;
+}
+
+.frame_nav_menu {
+    width: 80%;
+    height: 54px;
+    margin: 0 auto;
+    color: rgba(255, 255, 255, 0.65);
+}
+
+.frame_nav_logo {
+    width: 300px;
+    height: 54px;
+    display: inline-block;
+    float: left;
+}
+
+    .frame_nav_logo a {
+        text-decoration: none;
+        display: inline-block;
+    }
+
+        .frame_nav_logo a img {
+            display: inline-block;
+            vertical-align: middle;
+        }
+
+        .frame_nav_logo a font {
+            padding-left: 5px;
+            line-height: 54px;
+            color: white;
+            font-size: 16px;
+        }
+
+#frame_content {
+    width: 100%;
+    text-align: center;
+    background: url("../Images/background.jpg");
+    background-size: cover;
+    height: calc(100vh - 8px - 54px);
+    justify-content: center;
+    /*子元素水平居中*/
+    align-items: center;
+    /*子元素垂直居中*/
+    display: -webkit-flex;
+}
+
+#til {
+    width: 290px;
+    padding: 10px 15px;
+    /*上下  左右*/
+    display: block;
+    font-size: 20px;
+    font-weight: 600;
+    border-bottom: 3px solid #1890ff;
+    color: #000000;
+    margin-top: 10px;
+}
+
+#frame_content .TBox {
+    border-radius: 1px;
+    margin-top: 8px;
+}
+
+#frame_content .Link {
+    color: #1890ff;
+    transition: all 1s;
+    text-decoration: none;
+}
+
+    #frame_content .Link:hover {
+        color: #18c0ff;
+        transition: all 1s;
+        text-decoration: none;
+    }
+
+#frame_content .Btn_Login {
+    transition: all 1s;
+    background-color: #1890ff;
+    border-radius: 4px;
+}
+
+    #frame_content .Btn_Login:hover {
+        transition: all 1s;
+        background-color: #18b0ff;
+        border-radius: 4px;
+    }
+
+#Btn_Login:hover {
+    background: #18b0ff;
+    transition: all 2s;
+}
+
+#Btn_Login {
+    cursor: pointer;
+    background: #1c80f2;
+    color: #fff;
+    border-radius: 5%;
+    width: 54px;
+    height: 32px;
+    display: block;
+    line-height: 32px;
+    font-size: 14px;
+    transition: all 2s;
+    margin: 0 auto;
+}
+
+.Link {
+    font-size: 12px;
+}
